@@ -1,3 +1,37 @@
 # Metrónomo latino
 
-Metrónomo web por estilos de música latina e iberoamericana.
+Metrónomo web por estilos de música latina e iberoamericana, de la salsa de siempre a los ritmos actuales, para estudiar cada instrumento, acompañar un tema o bailar. Funciona en el navegador, sin instalar nada.
+
+**Web:** https://rvillalba1983.github.io/metronomo-latino/
+
+Es hermano del [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-flamenco/): comparte motor, interfaz, secuencias, marcajes propios y la misma cuenta de Supabase (con sus propios datos).
+
+## Qué hace
+
+- **34 estilos.** Principales: salsa, son cubano, chachachá, merengue, bachata, cumbia, bossa nova, samba, tango y reguetón. Caribe: mambo, rumba guaguancó, danzón, bolero, boogaloo, timba, afro 6/8, plena y bomba. Sudamérica y México: vallenato, baião y forró, milonga, candombe, chacarera, zamba, joropo, festejo, landó, ranchera y corrido norteño. Urbanos: dembow, trap latino, salsa choke y moombahton.
+- **Marcajes:** de estudio (pulso, claves 2-3 y 3-2, cada instrumento por separado), para acompañar un tema y para bailar. De cada marcaje completo salen solos los «Solo clave», «Solo conga»… para aprender cada parte.
+- **Tempo «de siempre»:** el bpm es el que marcaría un metrónomo normal para la notación habitual de cada estilo (negra; blanca en los estilos con clave de dos compases; negra con puntillo en 6/8). La figura sale junto al número.
+- **Instrumentos:** clave, cáscara, aro, campana (cencerro), triángulo, güiro, güira, maracas, conga abierta y tapao, tumbadora, bongó macho y hembra, timbal, tambora, tamborim, surdo, bombo legüero, cajón (peruano) grave y agudo, bombo y caja de batería, bajo, palmas y coros grabados.
+- **Secuencias por minutos** y por compases, con plantillas: calentamiento, subida, escalera, tema completo (verso, montuno y mambo en los estilos cubanos), clase de baile…
+- **Tus marcajes y tus sonidos:** editor sobre la rejilla y grabación/subida de golpes y coros. Con Google se guardan en la web para todos; sin sesión, en el navegador.
+- **App instalable (PWA)** que funciona sin conexión y suena con la pantalla bloqueada.
+
+## Estructura
+
+| Archivo | Qué contiene |
+|---|---|
+| `js/sonidos.js` | Instrumentos sintetizados con Web Audio y `CATALOGO` (id, nombre, familia) que usa toda la interfaz |
+| `js/sonidos-reales.js` | Grabaciones CC0 de palmas y cajón |
+| `js/marcajes.js` | Estilos y patrones (`estilo(id, info, marcajes)`), desglose por instrumento, compás en silencio y coros |
+| `js/motor.js`, `js/app.js` | Motor de tiempo e interfaz (los mismos que el flamenco; los objetos globales conservan el nombre `Flamenco*`) |
+| `js/secuencia.js`, `js/plantillas.js` | Secuencias y plantillas |
+| `js/nube.js` | Supabase con `WEB = 'latino'`: cada fila lleva su web |
+| `supabase/webs.sql` | SQL común de las tres webs (flamenco, latino, canción de autor) |
+
+Para añadir un estilo: una llamada a `estilo(...)` en `js/marcajes.js`. Para un instrumento nuevo: su función en `js/sonidos.js`, en `SINTES` y en `CATALOGO`.
+
+## Supabase
+
+Mismo proyecto que el metrónomo flamenco. `supabase/webs.sql` añade la columna `web` y separa los datos de cada web; usuarios y administrador son comunes. Hay que añadir `https://rvillalba1983.github.io/metronomo-latino/**` en Authentication → URL Configuration → Redirect URLs. Mientras `webs.sql` no esté ejecutado, esta web guarda todo en el navegador.
+
+Notación de los patrones: `X` acento, `x` normal, `o` suave, `.` silencio. En güiro y güira, `X` es el raspado largo.
