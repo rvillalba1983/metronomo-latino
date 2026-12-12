@@ -613,7 +613,7 @@
    * separación mínima del estilo. jalear.reiniciar() al cambiar de marcaje.
    */
   function crearJaleador() {
-    let ultimo = -Infinity;
+    let ultimo = -Infinity, ultimoTexto = null;
     function jalear(est, m, paso, compas) {
       if (!m || !m.jaleos || !m.jaleos.pasos.includes(paso)) return null;
       const cfg = (INFO[est] && INFO[est].jaleos) || { minCompases: 4, textos: ['¡Wepa!'] };
@@ -621,7 +621,10 @@
       if (compas - ultimo < cfg.minCompases) return null;
       if (Math.random() >= m.jaleos.probabilidad) return null;
       ultimo = compas;
-      return cfg.textos[Math.floor(Math.random() * cfg.textos.length)];
+      // al azar entre los del palo, sin repetir el anterior
+      const resto = cfg.textos.length > 1 ? cfg.textos.filter(t => t !== ultimoTexto) : cfg.textos;
+      ultimoTexto = resto[Math.floor(Math.random() * resto.length)];
+      return ultimoTexto;
     }
     jalear.reiniciar = () => { ultimo = -Infinity; };
     return jalear;
