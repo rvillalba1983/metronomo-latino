@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Metrónomo latino</title>
+<meta name="description" content="Metrónomo latino online por estilos: salsa, son, cumbia, bachata, merengue, bossa nova, samba, tango, reguetón… con clave, congas, bongó, güiro y campana, velocidad ajustable y secuencias por minutos.">
+<meta name="theme-color" content="#0B3C49">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/iconos/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Clave">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-32 -32 64 64'%3E%3Crect x='-21' y='-21' width='42' height='42' fill='%23FFF3DE' rx='10'/%3E%3Cg fill='%230E7C7B'%3E%3Cellipse rx='8' ry='17' cy='-11'/%3E%3Cellipse rx='8' ry='17' cy='11'/%3E%3Cellipse rx='17' ry='8' cx='-11'/%3E%3Cellipse rx='17' ry='8' cx='11'/%3E%3C/g%3E%3Ccircle r='7' fill='%23C93E2A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/estilo.css?v=1">
+<link rel="stylesheet" href="css/secuencia.css?v=1">
+</head>
+<body>
+<header class="hero">
+  <div class="estrellas" aria-hidden="true"></div>
+  <div class="wrap hero-texto">
+    <p class="kicker">Ritmos para estudiar, tocar y bailar</p>
+    <h1>Metrónomo latino</h1>
+    <p class="lema">Clave, congas, bongó, güiro y campana con el ritmo de cada estilo, de la salsa de siempre al reguetón, <em>desde el Malecón</em>.</p>
+  </div>
+  <img class="paisaje" src="img/habana.svg?v=1" alt="" width="1200" height="240">
+  <div class="palos-zona">
+    <div class="wrap"><nav class="palos" id="palos" aria-label="Estilos"></nav></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="tablao" id="compas" aria-label="Compás">
+    <div class="destello" aria-hidden="true"></div>
+    <div class="destello-num" aria-hidden="true"></div>
+    <div class="sellos">
+      <div class="sello sello-palo" id="selloPalo"><span>Estilo</span><b id="selloPaloNombre"></b><span id="selloPaloCompas"></span></div>
+      <button type="button" class="sello sello-jaleos" id="selloJaleos" aria-haspopup="dialog" hidden><span class="sello-arriba">Coros</span><b id="selloTexto">¡Wepa!</b><span class="sello-abajo">activos</span></button>
+    </div>
+    <div class="compas">
+      <div class="pulsos" id="pulsos"></div>
+      <div class="contador"><span>Compás</span> <b id="nCompas">0</b></div>
+    </div>
+    <div class="rejilla" id="rejilla"></div>
+    <div class="ajuste-sonido" id="ajusteSonido" role="dialog" aria-label="Ajuste del sonido" hidden></div>
+    <p class="nota nota-palo" id="notaPalo" hidden></p>
+    <p class="nota leyenda-pulsos">Cada número se enciende como suena: <b class="ley-f">rojo</b> golpe fuerte, <b class="ley-m">ocre</b> normal, <b class="ley-s">pálido</b> suave y sin luz si ese tiempo va en silencio. El borde azul y el subrayado marcan los acentos del compás.</p>
+
+    <div class="mando">
+      <button class="play" id="play" aria-label="Empezar" title="Empezar / parar (barra espaciadora)">
+        <svg viewBox="0 0 24 24" class="i-play"><path d="M8 5v14l11-7z"/></svg>
+        <svg viewBox="0 0 24 24" class="i-stop"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg>
+      </button>
+      <div class="tempo">
+        <div class="bpm"><output id="bpmVal">100</output><span id="bpmFigura">bpm · negra</span></div>
+        <div class="escala-bpm">
+          <div class="marcas-bpm" id="marcasBpm" aria-label="Velocidades recomendadas"></div>
+          <input type="range" id="bpm" min="40" max="400" value="100" aria-label="Velocidad">
+        </div>
+        <div class="ajustes">
+          <button data-d="-5">−5</button><button data-d="-1">−1</button>
+          <button data-d="1">+1</button><button data-d="5">+5</button>
+          <button id="tap" class="tap" title="Pulsa al ritmo (3 veces o más) para fijar la velocidad. También con la tecla T" aria-describedby="tapAyuda">Tap</button>
+        </div>
+        <p class="tap-ayuda" id="tapAyuda"><b>Tap:</b> toca el botón al ritmo que quieras, 3 veces o más, y la velocidad se ajusta sola a tus toques. También vale la tecla <kbd>T</kbd>.</p>
+        <div class="opciones-visual">
+          <button type="button" class="conmutar" id="destello" aria-pressed="false" title="En cada acento se ilumina el fondo y sale grande su número">✦ Modo visual</button>
+          <button type="button" class="conmutar" id="mudo" aria-pressed="false" title="Quita el sonido: solo se ve" hidden>🔇 Sin sonido</button>
+          <span class="visual-ayuda">En cada acento se ilumina el fondo y sale grande su número.</span>
+        </div>
+        <div class="opciones-extra">
+          <div class="cuenta-entrada" title="Antes del primer compás suena la clave para que sepas cuándo entra el 1">
+            <span id="cuentaEtq">Cuenta de entrada</span>
+            <div class="segmentado" id="cuentaEntrada" role="radiogroup" aria-labelledby="cuentaEtq">
+              <button type="button" role="radio" data-v="0" aria-checked="true">Sin cuenta</button>
+              <button type="button" role="radio" data-v="mitad" aria-checked="false">½ compás</button>
+              <button type="button" role="radio" data-v="1" aria-checked="false">1 compás</button>
+            </div>
+          </div>
+          <label title="Con auriculares Bluetooth el sonido llega tarde y la luz se adelanta: súbelo hasta que coincidan">Retraso de la luz
+            <input type="range" id="retrasoLuz" min="0" max="400" step="10" value="0" aria-describedby="retrasoAyuda">
+            <output id="retrasoVal">0 ms</output>
+          </label>
+          <p class="visual-ayuda" id="retrasoAyuda">Con auriculares o altavoz Bluetooth el sonido llega tarde: sube el retraso hasta que la luz y el golpe vayan juntos (suele ser 150–250 ms).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque" id="panelMarcajes" aria-labelledby="tMarcajes">
+    <h2 id="tMarcajes">Marcajes</h2>
+    <p class="bloque-sub">Elige el ritmo: para estudiar cada instrumento, para acompañar un tema o para bailar.</p>
+    <div class="filtro-uso" id="filtroUso" role="group" aria-label="Filtrar marcajes"></div>
+    <div class="marcajes" id="marcajes"></div>
+    <details class="editor-marcajes" id="editorMarcajes"></details>
+  </section>
+
+  <section class="bloque" id="panelSecuencia" aria-label="Secuencia por minutos">
+    <section id="secuencia"></section>
+  </section>
+
+  <section class="bloque" id="panelSonidos" aria-labelledby="tSonidos">
+    <h2 id="tSonidos">Sonidos</h2>
+    <p class="bloque-sub">Graba o sube tus propios golpes y coros. Qué suena y a qué volumen se elige en el compás, tocando el nombre de cada fila.</p>
+    <section class="jaleos-propios" id="jaleosPropios"></section>
+  </section>
+</main>
+
+<a href="#compas" class="ir-compas" id="irCompas" aria-label="Ir al compás">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6l4 17H5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 16l4-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  <span>Compás</span>
+</a>
+
+<footer>
+  <div class="wrap pie">
+    <p class="firma">Con clave, del Caribe al Río de la Plata</p>
+    <p>Espacio: empezar/parar · Flechas: ±1 bpm · T: tap · Hecho con Web Audio, sin anuncios.</p>
+  </div>
+  <div class="zocalo" aria-hidden="true"></div>
+</footer>
+
+<script charset="utf-8" src="js/sonidos.js?v=1"></script>
+<script charset="utf-8" src="js/sonidos-reales.js?v=1"></script>
+<script charset="utf-8" src="js/marcajes.js?v=1"></script>
+<script charset="utf-8" src="js/marcajes-propios.js?v=1"></script>
+<script charset="utf-8" src="js/motor.js?v=1"></script>
+<script charset="utf-8" src="js/app.js?v=1"></script>
+<script charset="utf-8" src="js/movil.js?v=1"></script>
+<script charset="utf-8" src="js/plantillas.js?v=1"></script>
+<script charset="utf-8" src="js/secuencia.js?v=1"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script charset="utf-8" src="js/nube.js?v=1"></script>
+<script charset="utf-8" src="js/grabador.js?v=1"></script>
+<script charset="utf-8" src="js/sesion.js?v=1"></script>
+<script charset="utf-8" src="js/editor-marcajes.js?v=1"></script>
+<script charset="utf-8" src="js/pwa.js?v=1"></script>
+</body>
+</html>
