@@ -11,7 +11,7 @@
   S.CATALOGO.forEach(i => { if (i.id !== 'jaleo') NOMBRE_PISTA[i.id] = i.nombre; });
 
   const pref = Object.assign({
-    palo: 'salsa', marcaje: {}, bpm: {}, humano: 0.4,
+    palo: 'salsa', marcaje: {}, bpm: {}, humano: 0.4, vista: 'circulo',
     sonidos: { jaleo: [false, 0.9] }
   }, JSON.parse(localStorage.getItem(GUARDADO) || '{}'));
   // 13-dic (Lito): el retraso de la luz empieza en 0. Un valor guardado de antes (p. ej. 400 ms de una
@@ -285,7 +285,17 @@
   window.addEventListener('flamenco:marcajes', () => window.FlamencoApp.refrescar());
 
   /* ---------- Compás visual ---------- */
-  let celdasPorPaso = [], pulsosEl = [], pintado = '';
+  let celdasPorPaso = [], pulsosEl = [], pintado = '', circulo = null;
+  // Vista del compás: en círculo (la de serie, 13-dic) o en fila
+  function pintarVista() {
+    const circ = pref.vista !== 'fila';
+    $('#compas').classList.toggle('en-circulo', circ);
+    document.querySelectorAll('#vistaSel button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.vista === (circ ? 'circulo' : 'fila'))));
+  }
+  document.querySelectorAll('#vistaSel button').forEach(b => b.addEventListener('click', () => {
+    pref.vista = b.dataset.vista; guardar(); pintarVista();
+  }));
+  pintarVista();
   function pintarCompas(paso) {
     const e = Motor.estado();
     if (!paso) avisoJaleos();
@@ -351,6 +361,11 @@
       });
       rej.appendChild(fila);
     });
+    const caja = $('#circulo');
+    if (caja && window.CompasCirculo) {
+      circulo = window.CompasCirculo.crear(m, { pulsos: pulsosEl, nombres: NOMBRE_PISTA, compas: $('#nCompas').textContent });
+      caja.replaceChildren(circulo.el);
+    }
     pintarEstadoFilas();
   }
   let ultimoPaso = null, ultimoPulso = null, ultimoCompas = null;
@@ -394,7 +409,9 @@
       ultimoCompas = compas;
       if (Math.round(e.bpm) !== +$('#bpmVal').textContent) { $('#bpmVal').textContent = Math.round(e.bpm); $('#bpm').value = e.bpm; }
       $('#nCompas').textContent = x.entrada ? '–' : compas + 1;
+      if (circulo) circulo.compas($('#nCompas').textContent);
     }
+    if (circulo) circulo.marcar(paso, pulso);
     if (ultimoPaso != null && celdasPorPaso[ultimoPaso]) celdasPorPaso[ultimoPaso].forEach(c => c.classList.remove('ahora'));
     (celdasPorPaso[paso] || []).forEach(c => c.classList.add('ahora'));
     ultimoPaso = paso;
@@ -408,6 +425,7 @@
     $('#play').classList.remove('sonando'); $('#play').setAttribute('aria-label', 'Empezar');
     pulsosEl.forEach(d => d.classList.remove('on'));
     document.querySelectorAll('.celda.ahora').forEach(c => c.classList.remove('ahora'));
+    if (circulo) circulo.apagar();
     ultimoPaso = ultimoPulso = ultimoCompas = null;
   });
 
@@ -506,6 +524,13 @@
       const sm = f.querySelector('.inst small');
       if (sm) sm.textContent = !on ? 'apagado' : E ? E.de(inst).corto : '';
     });
+    // Leyenda de anillos de la vista en círculo
+    document.querySelectorAll('.anillos .inst').forEach(b => {
+      const inst = b.dataset.inst, on = pref.sonidos[inst] ? pref.sonidos[inst][0] : true;
+      b.classList.toggle('mudo', !on);
+      const sm = b.querySelector('small'); if (sm) sm.textContent = !on ? 'apagado' : '';
+    });
+    if (circulo) circulo.mudos(inst => pref.sonidos[inst] && !pref.sonidos[inst][0]);
   }
   document.addEventListener('flamenco:sonidos', () => { pintarEstadoFilas(); if (abierto) abrirAjuste(abierto.inst, abierto.ancla); });
 
@@ -554,7 +579,7 @@
     abierto = { inst, ancla };
   }
   document.addEventListener('click', e => {
-    const b = e.target.closest('.pista .inst, #selloJaleos');
+    const b = e.target.closest('.pista .inst, .anillos .inst, #selloJaleos');
     if (b) {
       const inst = b.id === 'selloJaleos' ? 'jaleo' : b.dataset.inst;
       if (abierto && abierto.ancla === b) cerrarAjuste(); else abrirAjuste(inst, b);
