@@ -24,7 +24,7 @@ Es hermano del [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-f
 | `js/sonidos.js` | Instrumentos sintetizados con Web Audio y `CATALOGO` (id, nombre, familia) que usa toda la interfaz |
 | `js/sonidos-reales.js` | Grabaciones CC0 de palmas y cajón |
 | `js/marcajes.js` | Estilos y patrones (`estilo(id, info, marcajes)`), desglose por instrumento, compás en silencio y coros |
-| `js/voz.js` y `voz/<idioma>.json` | Voz que cuenta: números 1-16 pregrabados por idioma (μ-law en base64, voz de Google Translate) y programados con el motor |
+| `js/voz.js` y `voz/<idioma>.json` | Voz que cuenta: números 1-16 pregrabados por idioma (μ-law en base64, voces masculinas de Microsoft Edge) y programados con el motor |
 | `js/motor.js`, `js/app.js` | Motor de tiempo e interfaz (los mismos que el flamenco; los objetos globales conservan el nombre `Flamenco*`) |
 | `js/secuencia.js`, `js/plantillas.js` | Secuencias y plantillas |
 | `js/nube.js` | Supabase con `WEB = 'latino'`: cada fila lleva su web |
