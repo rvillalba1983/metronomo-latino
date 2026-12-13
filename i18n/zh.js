@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "桑巴流派： surdo 、十六度军鼓、 tamborim 、ganzá 和 bell (agogô)。",
 "Escuchar": "听",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "空格键：开始/停止 · 箭头：± {0} bpm · T：点按 · 使用网络音频制作，无广告。",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "空格键：开始/停止 · 箭头：± {0} bpm · T：点按",
 "Este estilo no tiene marcajes con coros.": "这种风格没有合唱呼叫的模式。",
 "Este marcaje es de estudio y no lleva coros": "这是练习模式，没有合唱呼叫",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "这种模式有合唱呼叫，并且它们已经打开：它们会时不时地进来。 Tap即可调整它们",

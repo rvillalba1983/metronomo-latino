@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Škola samby: surdo, snare v šestnáctinách, tamborim, ganzá a zvon (agogô).",
 "Escuchar": "Poslouchat",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Mezerník: start/stop · Šipky: ± {0} bpm · T: klepnutí · Vytvořeno pomocí Web Audio, žádné reklamy.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Mezerník: start/stop · Šipky: ± {0} bpm · T: klepnutí",
 "Este estilo no tiene marcajes con coros.": "Tento styl nemá žádné vzory s voláním sboru.",
 "Este marcaje es de estudio y no lleva coros": "Toto je cvičný vzor a nemá žádné sborové volání",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Tento vzor má sborová volání a jsou zapnutá: občas přijdou. Tap je upravte",

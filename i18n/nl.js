@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Sambaschool: surdo, snare in zestienden, tamborim, ganzá en bel (agogô).",
 "Escuchar": "Luisteren",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Spatie: start/stop · Pijlen: ± {0} bpm · T: tikken · Gemaakt met webaudio, geen advertenties.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Spatie: start/stop · Pijlen: ± {0} bpm · T: tikken",
 "Este estilo no tiene marcajes con coros.": "Deze stijl heeft geen patronen met refreinoproepen.",
 "Este marcaje es de estudio y no lleva coros": "Dit is een oefenpatroon en bevat geen refreinoproepen",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Dit patroon heeft refreinen en ze staan aan: ze komen zo nu en dan binnen. Tap om ze aan te passen",

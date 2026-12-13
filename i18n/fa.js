@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "مکتب سامبا: surdo ، دام در شانزدهم، tamborim ، گانزا و بل (اگوگو).",
 "Escuchar": "گوش کن",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "فاصله: شروع/توقف · پیکان: ± {0} bpm · T: ضربه بزنید · ساخته شده با وب صوتی، بدون تبلیغات.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "فاصله: شروع/توقف · پیکان: ± {0} bpm · T: ضربه بزنید",
 "Este estilo no tiene marcajes con coros.": "این سبک هیچ الگوی با فراخوانی کر ندارد.",
 "Este marcaje es de estudio y no lleva coros": "این یک الگوی تمرینی است و صداهای همخوانی ندارد",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "این الگو دارای تماس‌های گروهی است و آنها فعال هستند: هر از گاهی وارد می‌شوند. برای تنظیم آنها Tap",

@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Samba makaranta: surdo, tarko a cikin goma sha shida, tamborim, ganzá da kararrawa (agogô).",
 "Escuchar": "Saurara",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Sarari: farawa/tsayawa · Kibau: ± {0} bpm · T: matsa · Anyi da Audio na Yanar Gizo, babu talla.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Sarari: farawa/tsayawa · Kibau: ± {0} bpm · T: matsa",
 "Este estilo no tiene marcajes con coros.": "Wannan salon ba shi da alamu tare da kiran mawaƙa.",
 "Este marcaje es de estudio y no lleva coros": "Wannan tsarin aiki ne kuma bashi da kiran mawaƙa",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Wannan tsarin yana da kira na mawaƙa kuma suna kunne: za su shigo yanzu da sa'an nan. Tap don daidaita su",

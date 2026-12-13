@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "சம்பா பள்ளி: surdo, பதினாறில் ஸ்னேர், tamborim, ganzá மற்றும் பெல் (agogô).",
 "Escuchar": "கேள்",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "ஸ்பேஸ்: தொடக்கம்/நிறுத்தம் · அம்புக்குறிகள்: ± {0} bpm · T: தட்டவும் · Web Audio மூலம் உருவாக்கப்பட்டது, விளம்பரங்கள் இல்லை.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "ஸ்பேஸ்: தொடக்கம்/நிறுத்தம் · அம்புக்குறிகள்: ± {0} bpm · T: தட்டவும்",
 "Este estilo no tiene marcajes con coros.": "இந்த பாணியில் கோரஸ் அழைப்புகளுடன் எந்த வடிவங்களும் இல்லை.",
 "Este marcaje es de estudio y no lleva coros": "இது ஒரு பயிற்சி முறை மற்றும் கோரஸ் அழைப்புகள் இல்லை",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "இந்த பேட்டர்னில் கோரஸ் அழைப்புகள் உள்ளன, அவை இயக்கத்தில் உள்ளன: அவை அவ்வப்போது வரும். அவற்றைச் சரிசெய்ய Tap",

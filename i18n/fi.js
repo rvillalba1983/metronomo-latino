@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Sambakoulu: surdo, virvele kuudestoista, tamborim, ganzá ja kello (agogô).",
 "Escuchar": "Kuunnella",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Välilyönti: aloitus/lopetus · Nuolet: ± {0} bpm · T: napautus · Made with Web Audio, ei mainoksia.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Välilyönti: aloitus/lopetus · Nuolet: ± {0} bpm · T: napautus",
 "Este estilo no tiene marcajes con coros.": "Tässä tyylissä ei ole kuorokutsujen kuvioita.",
 "Este marcaje es de estudio y no lleva coros": "Tämä on harjoitusmalli, eikä siinä ole kuorokutsuja",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Tässä kuviossa on kuorokutsuja ja ne ovat päällä: niitä tulee silloin tällöin. Tap niitä napauttamalla",

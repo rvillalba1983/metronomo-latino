@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Ụlọ akwụkwọ Samba: surdo, ọnyà na iri na isii, tamborim, ganzá na mgbịrịgba (agogô).",
 "Escuchar": "Gee ntị",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Oghere: mmalite/nkwụsị · Àkú: ± {0} bpm · T: kpatụ · Eji Weebụ Audio mee, enweghị mgbasa ozi.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Oghere: mmalite/nkwụsị · Àkú: ± {0} bpm · T: kpatụ",
 "Este estilo no tiene marcajes con coros.": "Ụdị a enweghị ụkpụrụ nwere oku chorus.",
 "Este marcaje es de estudio y no lleva coros": "Nke a bụ ụkpụrụ omume na enweghị oku ukwe",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Ụkpụrụ a nwere oku chorus ma ha nọ: ha ga-abata ugbu a na mgbe ahụ. Tap iji dozie ha",

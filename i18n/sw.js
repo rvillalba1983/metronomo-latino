@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Shule ya Samba: surdo, mtego wa kumi na sita, tamborim, ganzá na kengele (agogô).",
 "Escuchar": "Sikiliza",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Nafasi: anza/simamisha · Mishale: ± {0} bpm · T: gonga · Imetengenezwa kwa Sauti ya Wavuti, bila matangazo.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Nafasi: anza/simamisha · Mishale: ± {0} bpm · T: gonga",
 "Este estilo no tiene marcajes con coros.": "Mtindo huu hauna ruwaza na simu za kwaya.",
 "Este marcaje es de estudio y no lleva coros": "Huu ni muundo wa mazoezi na hauna simu za kwaya",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Mchoro huu una simu za kwaya na zimewashwa: zitaingia mara kwa mara. Tap ili kuzirekebisha",

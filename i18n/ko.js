@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "삼바 학교: surdo, 16분의 스네어, tamborim, ganzá 및 bell(agogô).",
 "Escuchar": "듣다",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "스페이스: 시작/중지 · 화살표: ± {0} bpm · T: 탭 · 웹 오디오로 제작, 광고 없음.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "스페이스: 시작/중지 · 화살표: ± {0} bpm · T: 탭",
 "Este estilo no tiene marcajes con coros.": "이 스타일에는 코러스 콜에 패턴이 없습니다.",
 "Este marcaje es de estudio y no lleva coros": "연습패턴이며 코러스콜이 없습니다.",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "이 패턴에는 코러스 콜이 있고 켜져 있습니다. 가끔씩 들어오게 됩니다. Tap 조정하세요.",

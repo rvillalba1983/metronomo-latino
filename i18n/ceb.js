@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Samba school: surdo, lit-ag sa ikanapulo ug unom, tamborim, ganzá ug kampana (agogô).",
 "Escuchar": "Paminaw",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Luna: pagsugod/hunong · Mga pana: ± {0} bpm · T: tap · Gibuhat gamit ang Web Audio, walay ad.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Luna: pagsugod/hunong · Mga pana: ± {0} bpm · T: tap",
 "Este estilo no tiene marcajes con coros.": "Kini nga estilo walay mga sumbanan nga adunay mga tawag sa koro.",
 "Este marcaje es de estudio y no lleva coros": "Kini usa ka sumbanan sa praktis ug walay mga tawag sa chorus",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Kini nga sumbanan adunay mga chorus nga tawag ug kini anaa: sila mosulod karon ug unya. Tap aron ma-adjust kini",

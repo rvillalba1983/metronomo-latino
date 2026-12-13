@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Samba ကျောင်း- surdo ၊ ဆယ့်ခြောက်ခုမြောက် ကျော့ကွင်း၊ tamborim ၊ ganzá နှင့် bell (agogô)။",
 "Escuchar": "နားထောင်ပါ။",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "နေရာလွတ်- start/stop · မြှားများ- ± {0} bpm · T: ကိုနှိပ်ပါ · ဝဘ်အသံဖြင့် ပြုလုပ်ထားပြီး ကြော်ငြာများမရှိပါ။",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "နေရာလွတ်- start/stop · မြှားများ- ± {0} bpm · T: ကိုနှိပ်ပါ",
 "Este estilo no tiene marcajes con coros.": "ဤပုံစံတွင် သံပြိုင်ခေါ်ဆိုမှုပုံစံများ မရှိပါ။",
 "Este marcaje es de estudio y no lleva coros": "၎င်းသည် လေ့ကျင့်မှုပုံစံဖြစ်ပြီး သံပြိုင်ခေါ်ဆိုမှုများ မရှိပါ။",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ဤပုံစံတွင် သံပြိုင်ခေါ်ဆိုမှုများပါရှိပြီး ၎င်းတို့ကို ဖွင့်ထားသည်- ၎င်းတို့သည် ယခုနှင့်ထိုအခါတွင် ဝင်လာမည်ဖြစ်သည်။ ၎င်းတို့ကို Tap ညှိရန် တို့ပါ။",
