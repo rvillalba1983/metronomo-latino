@@ -24,10 +24,8 @@ Es hermano del [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-f
 | `js/sonidos.js` | Instrumentos sintetizados con Web Audio y `CATALOGO` (id, nombre, familia) que usa toda la interfaz |
 | `js/sonidos-reales.js` | Grabaciones CC0 de palmas y cajón |
 | `js/marcajes.js` | Estilos y patrones (`estilo(id, info, marcajes)`), desglose por instrumento, compás en silencio y coros |
-| `js/voz.js` y `voz/<idioma>.json` | Voz que cuenta: números 1-16 pregrabados por idioma (μ-law en base64, voces masculinas de Microsoft Edge) y programados con el motor |
-| `js/motor.js`, `js/app.js` | Motor de tiempo e interfaz (los mismos que el flamenco; los objetos globales conservan el nombre `Flamenco*`) |
-| `js/secuencia.js`, `js/plantillas.js` | Secuencias y plantillas |
-| `js/nube.js` | Supabase con `WEB = 'latino'`: cada fila lleva su web |
+| `js/config.js` | Lo propio de esta web para el código común: nombre, prefijo de claves, palo/estilo por defecto, textos |
+| `/musica-comun/v1/…` | Código común (motor, voz que cuenta, círculo, secuencias, editor, grabador, nube, idiomas, PWA, móvil): repo [musica-comun](https://github.com/rvillalba1983/musica-comun) |
 | `supabase/webs.sql` | SQL común de las tres webs (flamenco, latino, canción de autor) |
 
 Para añadir un estilo: una llamada a `estilo(...)` en `js/marcajes.js`. Para un instrumento nuevo: su función en `js/sonidos.js`, en `SINTES` y en `CATALOGO`.
@@ -37,3 +35,7 @@ Para añadir un estilo: una llamada a `estilo(...)` en `js/marcajes.js`. Para un
 Mismo proyecto que el metrónomo flamenco. `supabase/webs.sql` añade la columna `web` y separa los datos de cada web; usuarios y administrador son comunes. Hay que añadir `https://rvillalba1983.github.io/metronomo-latino/**` en Authentication → URL Configuration → Redirect URLs. Mientras `webs.sql` no esté ejecutado, esta web guarda todo en el navegador.
 
 Notación de los patrones: `X` acento, `x` normal, `o` suave, `.` silencio. En güiro y güira, `X` es el raspado largo.
+
+## Código común
+
+El motor y las herramientas comunes viven en el repo [musica-comun](https://github.com/rvillalba1983/musica-comun) y se cargan desde `https://rvillalba1983.github.io/musica-comun/v1/`. Aquí queda solo lo propio de esta web: `js/config.js`, sonidos, marcajes, plantillas, `js/app.js`, diseño (`css/estilo.css`, `img/`) y traducciones (`i18n/`). Para probar en local hay que servir la carpeta que contiene este repo y `musica-comun` a la vez (`python3 -m http.server` desde la carpeta de arriba).
