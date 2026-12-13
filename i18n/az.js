@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Samba məktəbi: surdo, on altıda tələ, tamborim, ganza və zəng (agogô).",
 "Escuchar": "Qulaq as",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Boşluq: start/stop · Oklar: ± {0} bpm · T: vurun · Veb Audio ilə hazırlanmışdır, reklam yoxdur.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Boşluq: start/stop · Oklar: ± {0} bpm · T: vurun",
 "Este estilo no tiene marcajes con coros.": "Bu üslubda xor zəngləri ilə heç bir nümunə yoxdur.",
 "Este marcaje es de estudio y no lleva coros": "Bu təcrübə nümunəsidir və xor çağırışı yoxdur",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Bu modeldə xor zəngləri var və onlar aktivdir: onlar indi və sonra daxil olacaqlar. Onları tənzimləmək üçün Tap",

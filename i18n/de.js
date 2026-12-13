@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Samba-Schule: surdo, Snare in Sechzehnteln, tamborim, Ganzá und Glocke (agogô).",
 "Escuchar": "Hören",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Leertaste: Start/Stopp · Pfeile: ± {0} bpm · T: Tippen · Hergestellt mit Web Audio, keine Werbung.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Leertaste: Start/Stopp · Pfeile: ± {0} bpm · T: Tippen",
 "Este estilo no tiene marcajes con coros.": "Dieser Stil hat keine Muster mit Refrain-Anrufen.",
 "Este marcaje es de estudio y no lleva coros": "Dies ist ein Übungsmuster und enthält keine Refrain-Anrufe",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Dieses Muster hat Refrain-Anrufe und sie sind aktiv: Sie werden ab und zu auftreten. Tap, um sie anzupassen",

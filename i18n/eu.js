@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Samba eskola: surdo, amarrua hamaseigarrenetan, tamborim, ganzá eta kanpaia (agogô).",
 "Escuchar": "Entzun",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Zuriunea: hasi/gelditu · Geziak: ± {0} bpm · T: sakatu · Web Audioarekin egina, iragarkirik gabe.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Zuriunea: hasi/gelditu · Geziak: ± {0} bpm · T: sakatu",
 "Este estilo no tiene marcajes con coros.": "Estilo honek ez du eredurik koru-deiekin.",
 "Este marcaje es de estudio y no lleva coros": "Hau praktika eredu bat da eta ez du koru-deirik",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Eredu honek koru-deiak ditu eta aktibatuta daude: noizean behin sartuko dira. Tap horiek doitzeko",

@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Sekolah samba: surdo, snare ing enem belas, tamborim, ganzá lan lonceng (agogô).",
 "Escuchar": "Rungokno",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Spasi: wiwitan/mandheg · Panah: ± {0} bpm · T: tutul · Digawe nganggo Audio Web, ora ana iklan.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Spasi: wiwitan/mandheg · Panah: ± {0} bpm · T: tutul",
 "Este estilo no tiene marcajes con coros.": "Gaya iki ora duwe pola karo panggilan paduan suara.",
 "Este marcaje es de estudio y no lleva coros": "Iki minangka pola latihan lan ora ana panggilan paduan suara",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Pola iki nduweni panggilan paduan suara lan aktif: dheweke bakal mlebu saiki lan banjur. Tap kanggo nyetel",

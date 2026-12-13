@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Trường học Samba: surdo, snare ở thế kỷ mười sáu, tamborim, ganzá và bell (agogô).",
 "Escuchar": "Nghe",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Dấu cách: bắt đầu/dừng · Mũi tên: ± {0} bpm · T: tap · Được tạo bằng Web Audio, không có quảng cáo.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Dấu cách: bắt đầu/dừng · Mũi tên: ± {0} bpm · T: tap",
 "Este estilo no tiene marcajes con coros.": "Phong cách này không có mẫu với các cuộc gọi điệp khúc.",
 "Este marcaje es de estudio y no lleva coros": "Đây là một mẫu thực hành và không có lời kêu gọi hợp xướng",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Mẫu này có các cuộc gọi điệp khúc và chúng đang bật: thỉnh thoảng chúng sẽ xuất hiện. Tap để điều chỉnh chúng",

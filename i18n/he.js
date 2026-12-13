@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "אסכולת סמבה: surdo, מלכודת בשש עשרה, tamborim, ganzá ו-bell (agogô).",
 "Escuchar": "לְהַקְשִׁיב",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "רווח: התחלה/עצירה · חצים: ± {0} bpm · T: הקש · נוצר עם אודיו אינטרנט, ללא מודעות.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "רווח: התחלה/עצירה · חצים: ± {0} bpm · T: הקש",
 "Este estilo no tiene marcajes con coros.": "לסגנון זה אין דפוסים עם קריאות פזמון.",
 "Este marcaje es de estudio y no lleva coros": "זהו דפוס תרגול ואין לו קריאות מקהלה",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "לתבנית הזו יש קריאות מקהלה והן פועלות: הן ייכנסו מדי פעם. Tap כדי להתאים אותם",

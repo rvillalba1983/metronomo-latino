@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Samba school: surdo, snare in sixteenths, tamborim, ganzá and bell (agogô).",
 "Escuchar": "Listen",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Space: start/stop · Arrows: ±{0} bpm · T: tap · Made with Web Audio, no ads.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Space: start/stop · Arrows: ±{0} bpm · T: tap",
 "Este estilo no tiene marcajes con coros.": "This style has no patterns with chorus calls.",
 "Este marcaje es de estudio y no lleva coros": "This is a practice pattern and has no chorus calls",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "This pattern has chorus calls and they are on: they'll come in now and then. Tap to adjust them",

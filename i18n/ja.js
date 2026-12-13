@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "サンバ流派: surdo 、16 分のスネア、 tamborim 、ガンザ、ベル (アゴゴ)。",
 "Escuchar": "聞く",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "スペース: 開始/停止 · 矢印: ± {0} bpm · T: タップ · Web オーディオで作成され、広告はありません。",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "スペース: 開始/停止 · 矢印: ± {0} bpm · T: タップ",
 "Este estilo no tiene marcajes con coros.": "このスタイルにはコーラスコールが入るパターンはありません。",
 "Este marcaje es de estudio y no lleva coros": "練習用パターンですのでコーラスコールはありません",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "このパターンにはコーラスコールがあり、オンになっています。時々コーラスコールが入ります。 Tapて調整します",

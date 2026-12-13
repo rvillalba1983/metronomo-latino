@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "સામ્બા શાળા: surdo, સોળમીમાં સ્નેર, tamborim, ગાંઝા અને બેલ (એગોગો).",
 "Escuchar": "સાંભળો",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "સ્પેસ: સ્ટાર્ટ/સ્ટોપ · એરો: ± {0} bpm · T: ટેપ · વેબ ઓડિયો સાથે બનાવેલ, કોઈ જાહેરાતો નહીં.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "સ્પેસ: સ્ટાર્ટ/સ્ટોપ · એરો: ± {0} bpm · T: ટેપ",
 "Este estilo no tiene marcajes con coros.": "આ શૈલીમાં કોરસ કોલ્સ સાથે કોઈ પેટર્ન નથી.",
 "Este marcaje es de estudio y no lleva coros": "આ એક પ્રેક્ટિસ પેટર્ન છે અને તેમાં કોઈ કોરસ કોલ નથી",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "આ પેટર્નમાં કોરસ કૉલ્સ છે અને તે ચાલુ છે: તેઓ હવે પછી આવશે. તેમને સમાયોજિત કરવા માટે Tap",

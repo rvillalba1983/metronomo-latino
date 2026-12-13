@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Isikole se-Samba: surdo, ugibe kushumi nesithupha, tamborim, i-ganzá nensimbi (agogô).",
 "Escuchar": "Lalela",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Isikhala: qala/ima · Imicibisholo: ± {0} bpm · T: thepha · Kwenziwe ngomsindo wewebhu, azikho izikhangiso.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Isikhala: qala/ima · Imicibisholo: ± {0} bpm · T: thepha",
 "Este estilo no tiene marcajes con coros.": "Lesi sitayela asinawo amaphethini anamakholi ekhorasi.",
 "Este marcaje es de estudio y no lleva coros": "Lena iphethini yokuzilolonga futhi ayinakho amakholi ekhorasi",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Le phethini inamakholi ekhorasi futhi avuliwe: azongena njalo. Tap ukuze uzilungise",

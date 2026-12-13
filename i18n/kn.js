@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "ಸಾಂಬಾ ಶಾಲೆ: surdo, ಹದಿನಾರನೇ ವಯಸ್ಸಿನಲ್ಲಿ ಸ್ನೇರ್, tamborim, ಗನ್ಜಾ ಮತ್ತು ಬೆಲ್ (ಅಗೋಗೊ).",
 "Escuchar": "ಕೇಳು",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "ಸ್ಪೇಸ್: ಪ್ರಾರಂಭ/ನಿಲುಗಡೆ · ಬಾಣಗಳು: ± {0} bpm · T: ಟ್ಯಾಪ್ ಮಾಡಿ · ವೆಬ್ ಆಡಿಯೊದಿಂದ ಮಾಡಲ್ಪಟ್ಟಿದೆ, ಯಾವುದೇ ಜಾಹೀರಾತುಗಳಿಲ್ಲ.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "ಸ್ಪೇಸ್: ಪ್ರಾರಂಭ/ನಿಲುಗಡೆ · ಬಾಣಗಳು: ± {0} bpm · T: ಟ್ಯಾಪ್ ಮಾಡಿ",
 "Este estilo no tiene marcajes con coros.": "ಈ ಶೈಲಿಯು ಕೋರಸ್ ಕರೆಗಳೊಂದಿಗೆ ಯಾವುದೇ ಮಾದರಿಗಳನ್ನು ಹೊಂದಿಲ್ಲ.",
 "Este marcaje es de estudio y no lleva coros": "ಇದು ಅಭ್ಯಾಸದ ಮಾದರಿಯಾಗಿದೆ ಮತ್ತು ಯಾವುದೇ ಕೋರಸ್ ಕರೆಗಳನ್ನು ಹೊಂದಿಲ್ಲ",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ಈ ನಮೂನೆಯು ಕೋರಸ್ ಕರೆಗಳನ್ನು ಹೊಂದಿದೆ ಮತ್ತು ಅವುಗಳು ಆನ್ ಆಗಿವೆ: ಅವುಗಳು ಆಗೊಮ್ಮೆ ಈಗೊಮ್ಮೆ ಬರುತ್ತವೆ. ಅವುಗಳನ್ನು ಸರಿಹೊಂದಿಸಲು Tap",

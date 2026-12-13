@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Școala de samba: surdo, laț în șaisprezecele, tamborim, ganzá și clopot (agogô).",
 "Escuchar": "Asculta",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Spațiu: pornire/oprire · Săgeți: ± {0} bpm · T: atingeți · Realizat cu Web Audio, fără anunțuri.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Spațiu: pornire/oprire · Săgeți: ± {0} bpm · T: atingeți",
 "Este estilo no tiene marcajes con coros.": "Acest stil nu are modele cu apeluri de cor.",
 "Este marcaje es de estudio y no lleva coros": "Acesta este un model de practică și nu are apeluri de refren",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Acest model are apeluri de refren și sunt activate: vor veni din când în când. Tap pentru a le ajusta",

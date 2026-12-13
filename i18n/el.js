@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Σχολή σάμπα: surdo, παγίδα στα δέκατα έκτα, tamborim, ganzá και bell (agogô).",
 "Escuchar": "Ακούω",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Διάστημα: έναρξη/διακοπή · Βέλη: ± {0} bpm · T: πάτημα · Δημιουργήθηκε με ήχο ιστού, χωρίς διαφημίσεις.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Διάστημα: έναρξη/διακοπή · Βέλη: ± {0} bpm · T: πάτημα",
 "Este estilo no tiene marcajes con coros.": "Αυτό το στυλ δεν έχει μοτίβα με κλήσεις χορωδίας.",
 "Este marcaje es de estudio y no lleva coros": "Αυτό είναι ένα μοτίβο εξάσκησης και δεν έχει κλήσεις χορωδίας",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Αυτό το μοτίβο έχει κλήσεις χορωδίας και είναι ενεργοποιημένες: θα μπαίνουν πότε πότε. Tap για να τα προσαρμόσετε",

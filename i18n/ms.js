@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Sekolah Samba: surdo, jerat dalam enam belas, tamborim, ganzá dan loceng (agogô).",
 "Escuchar": "Dengar",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Ruang: mula/berhenti · Anak panah: ± {0} bpm · T: ketik · Dibuat dengan Audio Web, tiada iklan.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Ruang: mula/berhenti · Anak panah: ± {0} bpm · T: ketik",
 "Este estilo no tiene marcajes con coros.": "Gaya ini tidak mempunyai corak dengan panggilan korus.",
 "Este marcaje es de estudio y no lleva coros": "Ini adalah corak latihan dan tidak mempunyai panggilan korus",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Corak ini mempunyai panggilan korus dan ia dihidupkan: ia akan masuk dari semasa ke semasa. Tap untuk melaraskannya",

@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "സാംബ സ്കൂൾ: surdo, പതിനാറിലെ കെണി, tamborim, ഗൻസ, ബെൽ (അഗോഗോ).",
 "Escuchar": "കേൾക്കുക",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "ഇടം: ആരംഭിക്കുക/നിർത്തുക · അമ്പടയാളങ്ങൾ: ± {0} bpm · T: ടാപ്പ് ചെയ്യുക · വെബ് ഓഡിയോ ഉപയോഗിച്ച് നിർമ്മിച്ചത്, പരസ്യങ്ങളില്ല.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "ഇടം: ആരംഭിക്കുക/നിർത്തുക · അമ്പടയാളങ്ങൾ: ± {0} bpm · T: ടാപ്പ് ചെയ്യുക",
 "Este estilo no tiene marcajes con coros.": "ഈ ശൈലിയിൽ കോറസ് കോളുകളുള്ള പാറ്റേണുകളൊന്നുമില്ല.",
 "Este marcaje es de estudio y no lleva coros": "ഇതൊരു പരിശീലന പാറ്റേണാണ്, കൂടാതെ കോറസ് കോളുകളൊന്നുമില്ല",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ഈ പാറ്റേണിൽ കോറസ് കോളുകൾ ഉണ്ട്, അവ ഓണാണ്: അവ ഇടയ്ക്കിടെ വരും. അവ ക്രമീകരിക്കാൻ Tap",

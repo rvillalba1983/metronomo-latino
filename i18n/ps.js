@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "د سامبا ښوونځی: surdo ، په شپاړسمه کې snare، tamborim ، ganzá او bell (agogô).",
 "Escuchar": "واورئ",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "ځای: پیل / ودرول · تیر: ± {0} bpm · T: tap · د ویب آډیو سره جوړ شوی، هیڅ اعلانونه.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "ځای: پیل / ودرول · تیر: ± {0} bpm · T: tap",
 "Este estilo no tiene marcajes con coros.": "دا سټایل د کورس غږونو سره هیڅ ډول نمونې نلري.",
 "Este marcaje es de estudio y no lleva coros": "دا د تمرین بیلګه ده او د کورس غږونه نلري",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "دا نمونه د کورس زنګونه لري او دوی روان دي: دوی به اوس او بیا راشي. د دوی د تنظیم کولو لپاره Tap",

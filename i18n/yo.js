@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Samba school: surdo, snare in sixteenths, tamborim, ganzá and bell (agogô).",
 "Escuchar": "Gbọ",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Ààyè: bẹ̀rẹ̀/dúró · Ọfà: ± {0} bpm · T: tẹ ni kia kia · Ti a ṣe pẹlu Audio Ayelujara, ko si ipolowo.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Ààyè: bẹ̀rẹ̀/dúró · Ọfà: ± {0} bpm · T: tẹ ni kia kia",
 "Este estilo no tiene marcajes con coros.": "Ara yii ko ni awọn ilana pẹlu awọn ipe akorin.",
 "Este marcaje es de estudio y no lleva coros": "Eyi jẹ ilana adaṣe ati pe ko ni awọn ipe akorin",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Awoṣe yii ni awọn ipe akorin ati pe wọn wa lori: wọn yoo wọle ni bayi ati lẹhinna. Tap lati ṣatunṣe wọn",

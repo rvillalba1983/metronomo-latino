@@ -237,6 +237,7 @@ I18N.add({
 "Escola de samba: surdo, caja en semicorcheas, tamborim, ganzá y campana (agogó).": "Samba iskola: surdo, pergő tizenhatodokban, tamborim, ganzá és csengő (agogô).",
 "Escuchar": "Hallgat",
 "Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap · Hecho con Web Audio, sin anuncios.": "Szóköz: start/stop · Nyilak: ± {0} bpm · T: koppintás · Webes hanggal készült, hirdetések nélkül.",
+"Espacio: empezar/parar · Flechas: ±{0} bpm · T: tap": "Szóköz: start/stop · Nyilak: ± {0} bpm · T: koppintás",
 "Este estilo no tiene marcajes con coros.": "Ebben a stílusban nincsenek kórushívási minták.",
 "Este marcaje es de estudio y no lleva coros": "Ez egy gyakorló minta, és nem tartalmaz kórushívásokat",
 "Este marcaje lleva coros y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Ebben a mintában vannak kórushívások, és ezek be vannak kapcsolva: időnként bejönnek. Tap a beállításhoz",
