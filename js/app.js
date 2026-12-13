@@ -14,6 +14,9 @@
     palo: 'salsa', marcaje: {}, bpm: {}, humano: 0.4,
     sonidos: { jaleo: [false, 0.9] }
   }, JSON.parse(localStorage.getItem(GUARDADO) || '{}'));
+  // 13-dic (Lito): el retraso de la luz empieza en 0. Un valor guardado de antes (p. ej. 400 ms de una
+  // prueba con Bluetooth) descuadraba la luz con la voz que cuenta: se vuelve a 0 una sola vez.
+  if (!pref.retrasoLuzA0) { pref.retrasoLuz = 0; pref.retrasoLuzA0 = true; try { localStorage.setItem(GUARDADO, JSON.stringify(pref)); } catch (e) {} }
   INSTRUMENTOS.forEach(i => { if (!pref.sonidos[i.id]) pref.sonidos[i.id] = [i.id !== 'jaleo', 0.85]; });
   // Última configuración de cada palo (en este navegador): sonidos y volúmenes, toque humano,
   // cuenta de entrada, modo visual y filtros. El marcaje y la velocidad ya se guardan por palo.
