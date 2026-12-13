@@ -47,7 +47,7 @@
     { id: 'cajonAgudo',   nombre: 'Cajón agudo',        familia: 'cuero',  largo: 0.2 },
     { id: 'bombo',        nombre: 'Bombo (batería)',    familia: 'bateria', largo: 0.35 },
     { id: 'caja',         nombre: 'Caja (redoblante)',  familia: 'bateria', largo: 0.18 },
-    { id: 'bajo',         nombre: 'Bajo',               familia: 'bajo',   largo: 0.4 },
+    { id: 'bajo',         nombre: 'Bajo apagado',       familia: 'bajo',   largo: 0.4 },
     { id: 'palmaClara',   nombre: 'Palmas',             familia: 'palmas', largo: 0.18 },
     { id: 'jaleo',        nombre: 'Coros',              familia: 'voz',    largo: 0 },
   ];
@@ -118,12 +118,13 @@
     n.connect(f).connect(g).connect(dest);
   }
 
-  // Claves: dos palos de madera dura, nota aguda y seca.
+  // Claves: dos palos de madera dura, «toc» agudo y seco. Solo percusión, sin nota
+  // (13-dic, Lito): la resonancia de la madera es ruido filtrado, no un seno afinado.
   function clave(t, vel, h, dest) {
     const b = 1 + azar(0.02 * h);
-    tono(t, dest, 2500 * b, 2450 * b, 0.07, vel * 0.8, 'sine', 0.01);
-    tono(t, dest, 5100 * b, 5000 * b, 0.02, vel * 0.12, 'sine', 0.01);
-    soplo(t, dest, 'bandpass', 4000, 2, vel * 0.25, 0.006);
+    soplo(t, dest, 'bandpass', 2500 * b, 5, vel * 5.5, 0.04);
+    soplo(t, dest, 'bandpass', 4200 * b, 2, vel * 0.6, 0.008);
+    tono(t, dest, 3000 * b, 1700 * b, 0.018, vel * 0.25, 'sine', 0.018);
   }
   // Cáscara: palitos en el casco metálico del timbal.
   function cascara(t, vel, h, dest) {
@@ -139,32 +140,32 @@
     tono(t, dest, 820 * b, 700 * b, 0.05, vel * 0.3, 'sine', 0.02);
     soplo(t, dest, 'bandpass', 2600, 1.2, vel * 0.5, 0.015);
   }
-  // Campana / cencerro: dos cuadradas desafinadas por un pasabanda, golpe y cola corta.
+  // Campana / cencerro: golpe de metal sin nota (13-dic, Lito: solo percusión). El brillo del
+  // cencerro sale de ruido por pasabandas desparejos (inarmónicos) con cola corta.
   function campana(t, vel, h, dest) {
-    const b = 1 + azar(0.01 * h);
-    const bp = filtro('bandpass', 1500, 1.2);
+    const b = 1 + azar(0.03 * h);
+    const n = fuenteRuido(t, 0.2);
     const g = ctx.createGain();
     g.gain.setValueAtTime(0.0001, t);
-    g.gain.linearRampToValueAtTime(vel * 0.6, t + 0.001);
-    g.gain.exponentialRampToValueAtTime(vel * 0.18, t + 0.03);
-    g.gain.exponentialRampToValueAtTime(0.0001, t + 0.28);
-    bp.connect(g).connect(dest);
-    [560, 845].forEach(f => {
-      const o = ctx.createOscillator();
-      o.type = 'square';
-      o.frequency.value = f * b;
-      o.connect(bp);
-      o.start(t); o.stop(t + 0.3);
+    g.gain.linearRampToValueAtTime(vel * 2.4, t + 0.001);
+    g.gain.exponentialRampToValueAtTime(vel * 0.5, t + 0.025);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + 0.16);
+    n.connect(g);
+    [[830, 4, 1], [1370, 5, 0.8], [2950, 3, 0.4]].forEach(([f, q, a]) => {
+      const bp = filtro('bandpass', f * b, q);
+      const ga = ctx.createGain(); ga.gain.value = a;
+      g.connect(bp).connect(ga).connect(dest);
     });
-    soplo(t, dest, 'bandpass', 3000, 1, vel * 0.25, 0.01);
+    soplo(t, dest, 'bandpass', 3500, 1, vel * 0.5, 0.01);
   }
-  // Triángulo: parciales inarmónicos; fuerte = abierto (largo), suave = tapado (corto).
+  // Triángulo: fuerte = abierto (largo), suave = tapado (corto). Sin nota (13-dic, Lito): el
+  // metal es un siseo brillante de ruido agudo, no parciales afinados.
   function triangulo(t, vel, h, dest, o) {
-    const largo = vel >= 0.75 ? 0.9 : 0.12;
-    const b = 1 + azar(0.01 * h);
-    [[1250, 0.5], [3520, 0.3], [5850, 0.2], [8100, 0.1]].forEach(([f, a]) => {
-      tono(t, dest, f * b, f * b, largo * (1 - f / 12000), vel * a * 0.5, 'sine', 0.01);
-    });
+    const largo = vel >= 0.75 ? 0.5 : 0.07;
+    const b = 1 + azar(0.04 * h);
+    soplo(t, dest, 'highpass', 6500 * b, 0.7, vel * 0.55, largo);
+    soplo(t, dest, 'bandpass', 9000 * b, 2, vel * 0.5, largo * 0.8);
+    soplo(t, dest, 'bandpass', 4300 * b, 3, vel * 0.5, 0.012);
   }
   // Raspados: serie de microgolpes (dientes del güiro o de la güira) a lo largo del gesto.
   function raspado(t, vel, h, dest, largo, rate, tipo, freq, q) {
@@ -192,12 +193,14 @@
     soplo(t, dest, 'highpass', 5200 * (1 + azar(0.08 * h)), 0.9, vel * 0.7, 0.05, 0.006);
     soplo(t + 0.008, dest, 'bandpass', 8000, 1, vel * 0.25, 0.04, 0.004);
   }
-  // Cueros con la mano
+  // Cueros con la mano. Sin nota (13-dic, Lito): el parche cae de afinación durante todo el
+  // golpe (nunca se queda en un tono fijo), es más corto y lleva cuerpo de ruido filtrado.
   function cuero(t, vel, h, dest, f, caida, golpe) {
     const b = 1 + azar(0.03 * h);
-    tono(t, dest, f * 1.12 * b, f * b, caida, vel * 0.9, 'sine', 0.02);
-    tono(t, dest, f * 2.3 * b, f * 2.2 * b, caida * 0.35, vel * 0.18, 'sine', 0.02);
-    soplo(t, dest, 'bandpass', golpe, 1, vel * 0.3, 0.012);
+    const c = caida * 0.55;
+    tono(t, dest, f * 1.5 * b, f * 0.7 * b, c, vel * 0.75, 'sine', c);
+    soplo(t, dest, 'bandpass', f * 1.2 * b, 2, vel * 1.4, c * 0.8);
+    soplo(t, dest, 'bandpass', golpe, 1, vel * 0.45, 0.012);
   }
   function congaAbierta(t, vel, h, dest) { cuero(t, vel, h, dest, 225, 0.26, 1800); }
   function tumbadora(t, vel, h, dest) { cuero(t, vel, h, dest, 165, 0.32, 1400); }
@@ -208,72 +211,70 @@
     const b = 1 + azar(0.05 * h);
     soplo(t, dest, 'bandpass', 1300 * b, 1.1, vel * 1.3, 0.04);
     soplo(t, dest, 'highpass', 3000, 0.7, vel * 0.4, 0.025);
-    tono(t, dest, 380 * b, 300 * b, 0.05, vel * 0.35, 'triangle', 0.02);
+    tono(t, dest, 420 * b, 260 * b, 0.04, vel * 0.3, 'triangle', 0.04);
   }
   // Timbal (pailas): parche tenso con metal que resuena
   function timbal(t, vel, h, dest) {
     const b = 1 + azar(0.03 * h);
-    tono(t, dest, 330 * b, 300 * b, 0.22, vel * 0.7, 'sine', 0.03);
-    tono(t, dest, 640 * b, 630 * b, 0.25, vel * 0.18, 'sine', 0.02);
-    soplo(t, dest, 'highpass', 3500, 0.7, vel * 0.35, 0.08);
+    tono(t, dest, 470 * b, 230 * b, 0.11, vel * 0.6, 'sine', 0.11);
+    soplo(t, dest, 'bandpass', 380 * b, 2, vel * 1.2, 0.08);
+    soplo(t, dest, 'highpass', 3500, 0.7, vel * 0.45, 0.1);
   }
   // Tambora dominicana: parche con mano, redondo y corto
   function tambora(t, vel, h, dest) {
     const b = 1 + azar(0.04 * h);
-    tono(t, dest, 190 * b, 125 * b, 0.18, vel * 0.95, 'sine', 0.05);
+    tono(t, dest, 230 * b, 95 * b, 0.15, vel * 0.95, 'sine', 0.15);
     soplo(t, dest, 'lowpass', 1200, 0.8, vel * 0.35, 0.03);
   }
   // Tamborim: tamborcito agudo de la samba, golpe con baqueta
   function tamborim(t, vel, h, dest) {
     const b = 1 + azar(0.04 * h);
-    tono(t, dest, 950 * b, 820 * b, 0.07, vel * 0.6, 'sine', 0.02);
+    tono(t, dest, 1250 * b, 650 * b, 0.045, vel * 0.45, 'sine', 0.045);
+    soplo(t, dest, 'bandpass', 950 * b, 3, vel * 1.2, 0.04);
     soplo(t, dest, 'bandpass', 4200, 1.3, vel * 0.5, 0.02);
   }
   // Surdo: bombo grave de la samba, largo
   function surdo(t, vel, h, dest) {
     const b = 1 + azar(0.02 * h);
-    tono(t, dest, 95 * b, 68 * b, 0.6, vel * 1.0, 'sine', 0.12);
+    tono(t, dest, 110 * b, 42 * b, 0.45, vel * 1.0, 'sine', 0.45);
     soplo(t, dest, 'lowpass', 700, 0.8, vel * 0.4, 0.04);
   }
   // Bombo legüero: grave con el sonido del cuero con pelo
   function bomboLeguero(t, vel, h, dest) {
     const b = 1 + azar(0.03 * h);
-    tono(t, dest, 110 * b, 72 * b, 0.45, vel * 1.0, 'sine', 0.08);
-    tono(t, dest, 170 * b, 150 * b, 0.12, vel * 0.2, 'triangle', 0.03);
+    tono(t, dest, 125 * b, 48 * b, 0.38, vel * 1.0, 'sine', 0.38);
+    tono(t, dest, 190 * b, 110 * b, 0.08, vel * 0.2, 'triangle', 0.08);
     soplo(t, dest, 'lowpass', 450, 0.7, vel * 0.6, 0.06);
   }
   // Bombo de batería (reguetón, trap, bachata moderna)
   function bombo(t, vel, h, dest) {
-    tono(t, dest, 150, 45, 0.38, vel * 1.1, 'sine', 0.07);
+    tono(t, dest, 150, 40, 0.34, vel * 1.1, 'sine', 0.3);
     soplo(t, dest, 'bandpass', 3000, 1, vel * 0.25, 0.006);
   }
   // Caja / redoblante: bordones (ruido) más el tono del parche
   function caja(t, vel, h, dest) {
     const b = 1 + azar(0.03 * h);
-    tono(t, dest, 230 * b, 180 * b, 0.08, vel * 0.5, 'triangle', 0.02);
+    tono(t, dest, 260 * b, 150 * b, 0.07, vel * 0.5, 'triangle', 0.07);
     soplo(t, dest, 'bandpass', 3800 * b, 0.7, vel * 1.1, 0.16);
     soplo(t, dest, 'highpass', 6000, 0.7, vel * 0.3, 0.1);
   }
-  // Bajo: pulsación grave (tumbao), fija en re
+  // Bajo apagado: el pulso del tumbao como golpe grave con la cuerda apagada, sin nota
+  // (13-dic, Lito: solo percusión). Antes sonaba un re fijo.
   function bajo(t, vel, h, dest) {
-    const o = ctx.createOscillator(), o2 = ctx.createOscillator();
-    o.type = 'sine'; o2.type = 'triangle';
-    o.frequency.value = 73.4; o2.frequency.value = 146.8;
-    const lp = filtro('lowpass', 900, 0.7);
-    const g = envolvente(t, vel * 0.9, 0.004, 0.45);
-    const g2 = envolvente(t, vel * 0.25, 0.003, 0.18);
-    o.connect(g).connect(dest); o2.connect(lp).connect(g2).connect(dest);
-    o.start(t); o.stop(t + 0.5); o2.start(t); o2.stop(t + 0.25);
+    const b = 1 + azar(0.04 * h);
+    tono(t, dest, 120 * b, 45 * b, 0.16, vel * 0.9, 'sine', 0.16);
+    soplo(t, dest, 'lowpass', 380 * b, 1, vel * 1.6, 0.07, 0.003);
+    soplo(t, dest, 'bandpass', 1200, 1, vel * 0.25, 0.008);
   }
   // Cajón (peruano): golpe grave del centro y agudo del borde
   function cajonBajo(t, vel, h, dest) {
     const base = 1 + azar(0.04 * h);
-    tono(t, dest, 130 * base, 58 * base, 0.32, vel, 'sine', 0.08);
+    tono(t, dest, 130 * base, 45 * base, 0.3, vel, 'sine', 0.3);
     soplo(t, dest, 'lowpass', 900, 0.7, vel * 0.35, 0.035);
   }
   function cajonAgudo(t, vel, h, dest) {
     const base = 1 + azar(0.05 * h);
-    tono(t, dest, 360 * base, 240 * base, 0.05, vel * 0.45, 'triangle', 0.03);
+    tono(t, dest, 360 * base, 200 * base, 0.05, vel * 0.45, 'triangle', 0.05);
     soplo(t, dest, 'bandpass', 1900 * base, 0.9, vel * 0.9, 0.06);
   }
   // Palmas (una palmada abierta)
