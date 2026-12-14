@@ -16,10 +16,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;500;600;700&display=swap">
-<script charset="utf-8" src="js/config.js?v=20"></script>
+<script charset="utf-8" src="js/config.js?v=21"></script>
 <script charset="utf-8" src="/musica-comun/v1/base/i18n.js"></script>
 <script charset="utf-8" src="/musica-comun/v1/base/sello.js"></script>
-<link rel="stylesheet" href="css/estilo.css?v=20">
+<link rel="stylesheet" href="css/estilo.css?v=21">
 <link rel="stylesheet" href="/musica-comun/v1/metronomo/secuencia.css">
 </head>
 <body>
@@ -30,7 +30,7 @@
     <h1>Metrónomo latino</h1>
     <p class="lema">Clave, congas, bongó, güiro y campana con el ritmo de cada estilo, de la salsa de siempre al reguetón, <em>desde el Malecón</em>.</p>
   </div>
-  <img class="paisaje" src="img/habana.svg?v=20" alt="" width="1200" height="240">
+  <img class="paisaje" src="img/habana.svg?v=21" alt="" width="1200" height="240">
   <div class="palos-zona">
     <div class="wrap"><nav class="palos" id="palos" aria-label="Estilos"></nav></div>
   </div>
@@ -47,12 +47,14 @@
     <div class="vista-sel" id="vistaSel" role="group" aria-label="Vista del compás">
       <button type="button" data-vista="fila"><i class="ico-fila" aria-hidden="true"></i><span>En fila</span></button>
       <button type="button" data-vista="circulo"><i class="ico-circulo" aria-hidden="true"></i><span>En círculo</span></button>
+      <button type="button" data-vista="escenario"><i class="ico-escenario" aria-hidden="true"></i><span>En escenario</span></button>
     </div>
     <div class="compas">
       <div class="pulsos" id="pulsos"></div>
       <div class="contador"><span>Compás</span> <b id="nCompas">0</b></div>
     </div>
     <div id="circulo"></div>
+    <div id="escenario"></div>
     <div class="rejilla" id="rejilla"></div>
     <div class="ajuste-sonido" id="ajusteSonido" role="dialog" aria-label="Ajuste del sonido" hidden></div>
     <p class="nota nota-palo" id="notaPalo" hidden></p>
@@ -133,17 +135,18 @@
   <div class="zocalo" aria-hidden="true"></div>
 </footer>
 
-<script charset="utf-8" src="js/sonidos.js?v=20"></script>
-<script charset="utf-8" src="js/sonidos-reales.js?v=20"></script>
-<script charset="utf-8" src="js/marcajes.js?v=20"></script>
+<script charset="utf-8" src="js/sonidos.js?v=21"></script>
+<script charset="utf-8" src="js/sonidos-reales.js?v=21"></script>
+<script charset="utf-8" src="js/marcajes.js?v=21"></script>
 <script charset="utf-8" src="/musica-comun/v1/metronomo/marcajes-propios.js"></script>
 <script charset="utf-8" src="/musica-comun/v1/metronomo/motor.js"></script>
 <script charset="utf-8" src="/musica-comun/v1/metronomo/voz.js"></script>
 <script charset="utf-8" src="/musica-comun/v1/metronomo/circulo.js"></script>
-<script charset="utf-8" src="js/app.js?v=20"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/escenario.js"></script>
+<script charset="utf-8" src="js/app.js?v=21"></script>
 <script charset="utf-8" src="/musica-comun/v1/metronomo/movil.js"></script>
 <script charset="utf-8" src="/musica-comun/v1/base/calibrar.js"></script>
-<script charset="utf-8" src="js/plantillas.js?v=20"></script>
+<script charset="utf-8" src="js/plantillas.js?v=21"></script>
 <script charset="utf-8" src="/musica-comun/v1/metronomo/secuencia.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script charset="utf-8" src="/musica-comun/v1/metronomo/nube.js"></script>
