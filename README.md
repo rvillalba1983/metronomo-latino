@@ -26,13 +26,13 @@ Es hermano del [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-f
 | `js/marcajes.js` | Estilos y patrones (`estilo(id, info, marcajes)`), desglose por instrumento, compás en silencio y coros |
 | `js/config.js` | Lo propio de esta web para el código común: nombre, prefijo de claves, palo/estilo por defecto, textos |
 | `/musica-comun/v1/…` | Código común (motor, voz que cuenta, círculo, secuencias, editor, grabador, nube, idiomas, PWA, móvil): repo [musica-comun](https://github.com/rvillalba1983/musica-comun) |
-| `supabase/webs.sql` | SQL común de las tres webs (flamenco, latino, canción de autor) |
+| `docs/CONFIGURACION.md` | Pages, Supabase y login de esta web (lo común, en musica-comun) |
 
 Para añadir un estilo: una llamada a `estilo(...)` en `js/marcajes.js`. Para un instrumento nuevo: su función en `js/sonidos.js`, en `SINTES` y en `CATALOGO`.
 
 ## Supabase
 
-Mismo proyecto que el metrónomo flamenco. `supabase/webs.sql` añade la columna `web` y separa los datos de cada web; usuarios y administrador son comunes. Hay que añadir `https://rvillalba1983.github.io/metronomo-latino/**` en Authentication → URL Configuration → Redirect URLs. Mientras `webs.sql` no esté ejecutado, esta web guarda todo en el navegador.
+Mismo proyecto que el metrónomo flamenco; esta web usa `web = 'latino'` y usuarios y administrador son comunes. Todo el SQL está en [musica-comun/supabase/](https://github.com/rvillalba1983/musica-comun/blob/main/supabase/README.md) (ya ejecutado) y la configuración (Redirect URL incluida) en [docs/CONFIGURACION.md](docs/CONFIGURACION.md).
 
 Notación de los patrones: `X` acento, `x` normal, `o` suave, `.` silencio. En güiro y güira, `X` es el raspado largo.
 
