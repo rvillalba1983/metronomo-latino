@@ -631,5 +631,184 @@
   }
   Object.defineProperty(FlamencoMarcajes, 'crearJaleador', { enumerable: false, value: crearJaleador });
 
+  // ---------- Marcajes complejos (22-dic, pedido de Lito): 4 más en cada estilo que tenía 4 o menos ----------
+  // Aquí solo van los golpes; nombres, descripciones y traducciones están en musica-comun/v1/metronomo/complejos.js.
+  if (global.MusicaComplejos) global.MusicaComplejos.poner(FlamencoMarcajes, {
+    son: [
+      ['cruzado',   { clave: 'X..x ..x. ..x. x...', maracas: '.oo. oo.o oo.o .ooo' }],
+      ['tresvoces', { clave: 'X..x ..x. ..x. x...', bajo: '...x ..x. ...x ..x.', campana: 'X.oo x.oo X.oo x.oo' }],
+      ['relleno',   { clave: 'x..x ..x. ..x. x...', bongoMacho: 'Xoxo xo.o Xoxo xo.o', bongoHembra: '.... ..x. .... ..xo', bajo: '...x ..x. ...x ..x.' }],
+      ['redoble',   { clave: 'X..x ..x. ..x. x...', bongoMacho: 'xo.o xo.o xo.o xxxx', bongoHembra: '.... ..x. .... ..Xx', bajo: '...x ..x. ...x ..x.' }],
+    ],
+    mambo: [
+      ['cruzado',   { cascara: 'X.x. xx.x x.xx .xx.', congaSlap: '.o.o ..o. .o.. o..o' }],
+      ['tresvoces', { clave: '..x. x... X..x ..x.', campana: 'X.o. x.oo X.o. x.oo', bajo: '...x ..x. ...x ..x.' }],
+      ['contra',    { congaAbierta: '...x ..xx ...x ..xx', campana: '..x. ..x. ..x. ..x.', bajo: '...x ..x. ...x ..x.', bombo: 'x... .... .... ....' }],
+      ['remate',    { timbal: 'x.xx x.xx X... ....', campana: 'X.o. x.o. X... ....', bajo: '...x ..x. X... ....' }],
+    ],
+    guaguanco: [
+      ['cruzado',   { clave: 'X..x ...x ..x. x...', congaSlap: '.oo. ooo. oo.o .ooo' }],
+      ['relleno',   { clave: 'x..x ...x ..x. x...', congaSlap: 'oxoo oxoo oxoo oxoo', congaAbierta: '..x. ..xx .... ..x.', tumbadora: '.... .... .... ..X.' }],
+      ['cambiados', { clave: 'o..o ...o ..o. o...', congaSlap: 'X..x ..x. .x.. x.x.', tumbadora: '.... .... .... ..x.' }],
+      ['redoble',   { clave: 'X..x ...x ..x. x...', cascara: 'o.oo .o.o o.o. oo.o', congaAbierta: '.... ..xx .... xxxx', tumbadora: '.... .... .... ..X.' }],
+    ],
+    danzon: [
+      ['cruzado',  { timbal: 'X.xx .xx. x.x. x...', guiro: '.o.. o..o .o.o .ooo' }],
+      ['relleno',  { timbal: 'Xoxx oxxo xoxo xooo', bajo: 'x... x... x... x...' }],
+      ['redoble',  { timbal: 'X.xx .xx. x.x. xxxx', guiro: 'X.xx X.xx X.xx X...', bajo: 'x... x... x... x...' }],
+      ['completo', { timbal: 'X.xx .xx. x.x. x...', guiro: 'X.xx X.xx X.xx X.xx', congaSlap: '..x. .... ..x. ....', congaAbierta: '.... ..xx .... ..xx', bajo: 'x... ..x. x... x...' }],
+    ],
+    bolero: [
+      ['cruzado', { maracas: 'X... x.x. x... x.x.', guiro: '..oo .o.o ..oo .o.o' }],
+      ['relleno', { bongoMacho: 'xoxo xoxo xoxo x.oo', bongoHembra: '.... .... .... .x..', bajo: 'x... .... x... x...' }],
+      ['dobles',  { bajo: 'Xo.. .... xo.. ....', congaSlap: '.... xo.. .... ....', congaAbierta: '.... .... .... xo..', maracas: '..o. ..o. ..o. ..o.' }],
+      ['redoble', { bongoMacho: 'xoxo xo.o xoxo xxxx', bongoHembra: '.... .... .... ..Xx', maracas: 'x... x.x. x... x...', bajo: 'x... .... x... x...' }],
+    ],
+    boogaloo: [
+      ['cruzado',   { campana: 'X.x. x.xx x.x. x.xx', congaSlap: '.o.o .x.. .o.o .x..' }],
+      ['cambiados', { campana: 'X..x ..x. .x.. x.x.', palmaClara: '.... x... .... x...', bajo: 'x... .... x... ....' }],
+      ['completo',  { palmaClara: '.... X... .... X...', campana: 'x.o. x.o. x.o. x.o.', congaSlap: '..x. x..o ..x. x...', congaAbierta: '.... ..xx .... ..xx', bajo: 'X..x ..x. x..x ..x.' }],
+      ['remate',    { palmaClara: '..x. X.x. X... ....', campana: 'x.o. x.xx X... ....', bajo: 'X..x ..x. X... ....' }],
+    ],
+    timba: [
+      ['cruzado',  { campana: 'X.x. x..x X.x. x..x', caja: '.o.o .xo. .o.o .xo.' }],
+      ['completo', { clave: '..x. x... X..x ...x', bombo: '...x ..x. ...x ..x.', campana: 'x.oo x.o. x.oo x.o.', caja: '..x. .o.. ..x. .oo.', congaAbierta: '.... .xxx .... .xxx', bajo: '...x .x.. x..x ..x.' }],
+      ['contra',   { bajo: '...x .x.. ...x ..x.', caja: '..x. ..x. ..x. ..xx', campana: '.x.. .x.. .x.. .x..', bombo: 'x... .... .... ....' }],
+      ['redoble',  { bombo: '...x ..x. ...x ..x.', campana: 'x.o. x.o. x.o. x...', timbal: '.... ..x. .... Xxxx', bajo: '...x ..x. .x.x ....' }],
+    ],
+    afro68: [
+      ['cruzado',  { campana: 'X.x .xx .x. x.x', congaAbierta: '.o. o.. o.o .o.' }],
+      ['tresdos',  { tumbadora: 'X.. x.. x.. x..', campana: 'X.x .x. x.x .x.' }],
+      ['completo', { campana: 'X.x .xx .x. x.x', maracas: 'x.o x.o x.o x.o', congaSlap: '.x. x.. .x. x..', congaAbierta: '..x ..x ..x .xx', tumbadora: 'x.. .x. x.. ...' }],
+      ['redoble',  { campana: 'X.x .xx .x. x.x', congaAbierta: '..x ..x ..x xxx', tumbadora: 'x.. ... x.. ..X' }],
+    ],
+    plena: [
+      ['cruzado',   { tumbadora: 'X... ..x. x... ..x.', bongoMacho: '..o. x..o ..o. x..o', bongoHembra: '.o.. .o.. .o.. .o..' }],
+      ['relleno',   { tumbadora: 'X... .... x... ..x.', bongoMacho: '..xo .oxo ..xo .oxo', bongoHembra: '.o.. x.o. .o.. x.oo' }],
+      ['cambiados', { bongoMacho: 'X..x ..x. .x.. x.x.', tumbadora: 'x... .... x... ....', guiro: '..o. o... o.o. ...o' }],
+      ['remate',    { bongoMacho: 'x.xx x.xx X... ....', tumbadora: 'X... ..x. X... ....', guiro: 'X.oo X.oo X... ....' }],
+    ],
+    bomba: [
+      ['cruzado',   { cascara: 'X... x.x. ..x. x...', congaSlap: '.oxo .o.o oo.o .oxo' }],
+      ['cambiados', { congaSlap: 'X..x ..x. .x.. x.x.', tumbadora: 'x... .... ..x. ....', maracas: 'o... o... o... o...' }],
+      ['completo',  { cascara: 'X... x.x. ..x. x...', maracas: 'x... o... x... o...', tumbadora: 'x... ..x. ..x. ....', congaSlap: '.... x... .... x.o.', congaAbierta: '..o. ...x .... ..xx' }],
+      ['redoble',   { cascara: 'X... x.x. ..x. x...', tumbadora: 'x... .... ..x. ....', congaAbierta: '.... ..xx .... Xxxx' }],
+    ],
+    vallenato: [
+      ['relleno',   { guiro: 'X.xx x.xx X.xx x.xx', congaSlap: 'oo.x oo.o oo.x oo.o', bongoHembra: 'x... ..x. x... ..x.' }],
+      ['cambiados', { bongoMacho: 'X..x ..x. .x.. x.x.', guiro: 'x.oo x.oo x.oo x.oo', bajo: 'x... .... x... x...' }],
+      ['tresvoces', { guiro: 'X.xx X.xx X.xx X.xx', bongoMacho: '...o x..x ...o x..x', bajo: 'x... .... x... ..x.' }],
+      ['redoble',   { guiro: 'X.xx X.xx X.xx X.xx', bongoMacho: '...o x... ..xx xxxx', bongoHembra: 'x... .... x... ..Xx', bajo: 'x... .... x... x...' }],
+    ],
+    bossa: [
+      ['cruzado',   { aro: 'X..x ..x. ..x. .x..', maracas: '.oo. oo.o oo.o o.oo' }],
+      ['tresvoces', { aro: 'X..x ..x. ..x. .x..', bombo: 'x..o x..o x..o x..o', maracas: 'x.oo x.oo x.oo x.oo' }],
+      ['relleno',   { aro: 'x..x ..x. ..x. .x..', maracas: 'xooo xoxo xooo xoxo', bombo: 'x..o x..o x..o x..o' }],
+      ['cambiados', { aro: 'X..x ..x. .x.. x.x.', bombo: 'x... .... x... ....', maracas: 'o.o. o.o. o.o. o.o.' }],
+    ],
+    samba: [
+      ['cruzado',   { tamborim: 'X.x. .x.x .x.. x.x.', caja: '.o.o o.o. o.oo .o.o' }],
+      ['tresvoces', { surdo: 'o... X... o... X.o.', tamborim: 'x.x. .x.x .x.. x.x.', campana: 'x..x ..x. x..x .x..' }],
+      ['contra',    { tamborim: '.x.x .x.x .x.x .xx.', caja: '..o. ..o. ..o. ...o', surdo: '.... x... .... X...' }],
+      ['redoble',   { surdo: 'o... X... o... X...', caja: 'xoox xoox xoox xxxx', tamborim: 'x.x. .x.x .... ....', maracas: 'xoox xoox xoox xoox' }],
+    ],
+    baiao: [
+      ['cruzado',   { bombo: 'X..x ..x. X..x ....', triangulo: '.oo. oo.o .oo. oxoo' }],
+      ['relleno',   { bombo: 'X..x .... X..x ....', aro: '.... x..o .... x.o.', triangulo: 'ooxo ooxo ooxo ooxo' }],
+      ['dobles',    { bombo: 'Xo.. .... xo.. ....', aro: '.... xo.. .... xo..', triangulo: '..x. ..x. ..x. ..x.' }],
+      ['redoble',   { bombo: 'X..x .... X..x ....', aro: '.... x... .... xxxx', triangulo: 'oo.x oo.x oo.x oo.x' }],
+    ],
+    tango: [
+      ['cambiados', { bajo: 'X. .x .. X.', aro: '.. x. .. .x', guiro: '.o .. o. ..' }],
+      ['contra',    { aro: '.x .o .x .X', bajo: 'X. .. .. ..', guiro: '.. .x .. .x' }],
+      ['dobles',    { bajo: 'Xo.. .... xo.. ....', aro: '.... xo.. .... xo..', guiro: '..o. ..o. ..o. ..o.' }],
+      ['remate',    { bajo: 'X... x... X... ....', aro: '.... ..xx X... ....', guiro: '..o. x.xo .... ....' }],
+    ],
+    milonga: [
+      ['cruzado',   { bajo: 'X. .x x. x.', aro: '.o o. .o .o' }],
+      ['tresvoces', { bajo: 'X. .x .. x.', aro: '.. x. .x .x', guiro: 'o. o. o. o.' }],
+      ['redoble',   { bajo: 'X... ..x. x... x...', aro: '..o. .... ..o. xxxx', cajonBajo: 'x... .... x... ....' }],
+      ['remate',    { bajo: 'X... ..x. X... ....', aro: '..x. x.xx X... ....' }],
+    ],
+    candombe: [
+      ['cruzado',  { bongoMacho: '.xo. .xo. .xo. .xo.', tumbadora: 'X..x o..x X..x o..x' }],
+      ['relleno',  { bongoMacho: '.xx. .xx. .xx. .xx.', congaAbierta: 'o..x ooox o..x oxoo', tumbadora: 'X... ..x. .... x...' }],
+      ['completo', { cascara: 'x.x. .x.x ..x. x...', bongoMacho: '.xx. .xx. .xx. .xx.', congaAbierta: '...x x..x ..x. ..xo', congaSlap: 'o... .... o... x...', tumbadora: 'X..x ..x. .... x...' }],
+      ['redoble',  { cascara: 'x.x. .x.x ..x. x...', bongoMacho: '.xx. .xx. .xx. .xx.', congaAbierta: '.... x... ..x. xxxx', tumbadora: 'X... ..x. .... x...' }],
+    ],
+    chacarera: [
+      ['tresdos', { bomboLeguero: 'X...x. ..x...', palmaClara: 'X..... x.....' }],
+      ['relleno', { bomboLeguero: 'X..... x...x.', aro: 'ooxoxo ooxoxo', palmaClara: 'x..... x.....' }],
+      ['dobles',  { bomboLeguero: 'Xo.... xo....', aro: '..xoxo ..xoxo' }],
+      ['redoble', { bomboLeguero: 'X...x. X.....', aro: '..x.x. xxxxxx', palmaClara: 'x..... x.....' }],
+    ],
+    zamba: [
+      ['tresdos',   { bomboLeguero: 'X...x. ..x...', aro: 'x..... x.....' }],
+      ['dobles',    { bomboLeguero: 'Xo.... xo....', aro: '....xo ..xoxo' }],
+      ['relleno',   { bomboLeguero: 'X..... ..x.x.', aro: '.oxoxo xo.o.o', bajo: 'x..... ......' }],
+      ['tresvoces', { bomboLeguero: 'X..... ....x.', aro: '..x.x. x.x...', bajo: 'x...x. ..x...' }],
+    ],
+    joropo: [
+      ['tresdos',   { bajo: 'X...x. ..x...', maracas: 'X..... x.....' }],
+      ['cruzado',   { maracas: '.xoxox .xoxox', bajo: 'X..... x.....' }],
+      ['cambiados', { maracas: 'XooXoo XooXoo', bajo: '..x... x...x.', aro: 'x..x.. x..x..' }],
+      ['redoble',   { maracas: 'XoxoXo Xxxxxx', bajo: 'x...x. ..x...' }],
+    ],
+    festejo: [
+      ['cruzado',  { cajonBajo: 'X....x ..x...', cajonAgudo: '.ooxo. xo.oxo' }],
+      ['relleno',  { cajonBajo: 'X....x ......', cajonAgudo: '.oxoo. xoxoxo', palmaClara: 'x..... x.....' }],
+      ['completo', { cajonBajo: 'X....x ..x...', cajonAgudo: '..x... x.x.x.', guiro: 'o.o.o. o.o.x.', palmaClara: 'x..... x.....', campana: 'x.x..x .x..x.' }],
+      ['remate',   { cajonBajo: 'X..x.X ......', cajonAgudo: '..x.x. ......', palmaClara: 'x..x.X ......' }],
+    ],
+    lando: [
+      ['tresdos',   { cajonBajo: 'X...x. ..x...', palmaClara: 'x..... x.....' }],
+      ['dobles',    { cajonBajo: 'Xo.... xo....', cajonAgudo: '....xo ..xoxo' }],
+      ['relleno',   { cajonBajo: 'X..... x.....', cajonAgudo: '.o.oxo .oooxo', palmaClara: '..x... ..x...' }],
+      ['tresvoces', { cajonBajo: 'X..... x..x..', cajonAgudo: '..o.x. ..o.xo', campana: 'x.x..x .x..x.' }],
+    ],
+    ranchera: [
+      ['cruzado', { bajo: 'X. .x ..', aro: '.o x. xo' }],
+      ['tresdos', { bajo: 'X. .x ..', aro: 'x. x. x.' }],
+      ['contra',  { aro: '.x .o .x', bajo: 'X. .. ..' }],
+      ['redoble', { bajo: 'X... .... ....', aro: '.... x... xxxx', palmaClara: 'o... .... ....' }],
+    ],
+    corrido: [
+      ['cruzado', { bajo: 'X..x x...', caja: '.ox. .oxo' }],
+      ['relleno', { bajo: 'X... x...', caja: 'ooxo ooxo', bombo: 'x... x..o' }],
+      ['dobles',  { bombo: 'Xo.. xo..', caja: '..xo ..xo' }],
+      ['redoble', { bajo: 'X... x...', caja: '..x. xxxx', bombo: 'x... x...' }],
+    ],
+    reggaeton: [
+      ['cruzado',  { caja: '...X ..X. ...X ..X.', maracas: 'xoo. xo.o xoo. xo.o' }],
+      ['relleno',  { bombo: 'X... x... x... x...', caja: '...x ..x. ...x ..x.', maracas: 'xoxo xoxo xoxo xoxo' }],
+      ['remate',   { bombo: 'X... x... X... ....', caja: '...x ..xx X... ....', palmaClara: '.... x... x... ....' }],
+      ['redoble',  { bombo: 'X... x... x... x...', caja: '...x ..x. ...x xxxx', bajo: 'x..x ..x. x..x ....' }],
+    ],
+    dembow: [
+      ['cambiados', { caja: 'X..x ..x. .x.. x.x.', bombo: 'X... x... x... x...' }],
+      ['relleno',   { bombo: 'X... x... x..x x...', caja: 'o.ox o.x. o.ox o.xx', maracas: 'xoxo xoxo xoxo xoxo' }],
+      ['remate',    { bombo: 'X... x... X... ....', caja: '...x x.xx X... ....', palmaClara: '.... x... X... ....' }],
+      ['redoble',   { bombo: 'X... x... x... ....', caja: '...x ..x. ..xx xxxx', palmaClara: '.... x... .... ....' }],
+    ],
+    trap: [
+      ['relleno',   { bombo: 'X... ...x ..x. ....', caja: '...o .o.. X..o .oo.', maracas: 'x.o. x.o. x.o. x.oo' }],
+      ['cambiados', { maracas: 'X..x ..x. .x.. x.x.', bombo: 'X... .... ..x. ....', caja: '.... .... X... ....' }],
+      ['contra',    { bombo: 'X... ...x ..x. .x..', maracas: '..x. ..x. ..x. ..xx', caja: '.o.. ..o. .o.. ..o.' }],
+      ['redoble',   { bombo: 'X... ...x ..x. ....', maracas: 'x.x. x.x. x.x. xxxx', caja: '.... .... X... ..xx' }],
+    ],
+    salsaChoke: [
+      ['cruzado',  { caja: 'X..x ..x. ...x ..x.', congaAbierta: '.oo. oo.o ooo. oo.o' }],
+      ['completo', { bombo: 'X... .... x... ....', caja: '...x ..x. ...x ..x.', palmaClara: '.... x... .... x...', campana: 'x.o. x.o. x.o. x.o.', congaAbierta: '.... ..xx .... ..xx', bajo: '...x ..x. ...x ..x.' }],
+      ['remate',   { bombo: 'X... x... X... ....', caja: '...x ..xx X... ....', palmaClara: '.... x.x. X... ....' }],
+      ['redoble',  { bombo: 'X... .... x... ....', caja: '...x ..x. ...x xxxx', palmaClara: '.... x... .... x...', campana: 'x.o. x.o. x.o. x...' }],
+    ],
+    moombahton: [
+      ['relleno',   { bombo: 'X... x... x... x...', caja: 'o.ox o.x. o.ox o.x.', maracas: 'xoxo xoxo xoxo xoxo' }],
+      ['tresvoces', { bombo: 'X... x... x... x...', caja: '...x ..x. ...x ..x.', campana: 'x..x ..x. .x.. x...' }],
+      ['remate',    { bombo: 'X... x... X... ....', caja: '...x ..xx X... ....', maracas: '..x. ..x. .... ....' }],
+      ['redoble',   { bombo: 'X... x... x... x...', caja: '...x ..x. ...x xxxx', maracas: '..x. ..x. ..x. ..x.' }],
+    ],
+  });
+
   global.FlamencoMarcajes = FlamencoMarcajes;
 })(typeof window !== 'undefined' ? window : globalThis);
