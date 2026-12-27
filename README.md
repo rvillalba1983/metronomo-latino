@@ -12,10 +12,11 @@ Es hermano del [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-f
 - **Marcajes:** de estudio (pulso, claves 2-3 y 3-2, cada instrumento por separado), para acompañar un tema y para bailar. De cada marcaje completo salen solos los «Solo clave», «Solo conga»… para aprender cada parte.
 - **Tempo «de siempre»:** el bpm es el que marcaría un metrónomo normal para la notación habitual de cada estilo (negra; blanca en los estilos con clave de dos compases; negra con puntillo en 6/8). La figura sale junto al número.
 - **Instrumentos:** clave, cáscara, aro, campana (cencerro), triángulo, güiro, güira, maracas, conga abierta y tapao, tumbadora, bongó macho y hembra, timbal, tambora, tamborim, surdo, bombo legüero, cajón (peruano) grave y agudo, bombo y caja de batería, bajo, palmas y coros grabados.
-- **Contar en voz alta** (opcional, apagado por defecto): una voz dice los números de cada pulso al ritmo, según cómo se cuenta el marcaje (bulerías 12, 1, 2…), más fuerte en los acentos. Habla en el idioma de la web.
+- **Contar en voz alta** (opcional, apagado por defecto): una voz dice los números de cada pulso al ritmo, según cómo se cuenta el marcaje más fuerte en los acentos. Habla en el idioma de la web.
 - **Secuencias por minutos** y por compases, con plantillas: calentamiento, subida, escalera, tema completo (verso, montuno y mambo en los estilos cubanos), clase de baile…
 - **Tus marcajes y tus sonidos:** editor sobre la rejilla y grabación/subida de golpes y coros. Con Google se guardan en la web para todos; sin sesión, en el navegador.
 - **App instalable (PWA)** que funciona sin conexión y suena con la pantalla bloqueada.
+- **Común a los cuatro metrónomos:** vista en círculo, en fila o en escenario (con los palitos), silencios al azar, «Revisa tu compás» con el micrófono, grabar en audio o en vídeo, descargar el ritmo en un archivo, reloj MIDI, compartir por enlace o QR, «Mi práctica», rutinas, cuaderno de alumnos y copia de seguridad. 62 idiomas.
 
 ## Estructura
 
